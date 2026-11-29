@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "existing": false,
+  "directory": "content/blog",
+  "filename": "{slug}.md",
+  "format": "markdown",
+  "fields": {
+    "title": "title",
+    "description": "description",
+    "date": "date",
+    "updated": "updated",
+    "image": "image",
+    "imageAlt": "imageAlt",
+    "author": "author",
+    "category": "category",
+    "tags": null,
+    "slug": null
+  },
+  "constants": {},
+  "dateFormat": "iso",
+  "tagsFormat": "list",
+  "images": {
+    "directory": "public/images/blog",
+    "url": "/images/blog"
+  },
+  "url": "/blog/{slug}",
+  "index": "/blog",
+  "webhook": { "path": "/api/got-the-ref/publier" }
+}

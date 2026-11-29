@@ -9,6 +9,9 @@ import { CandidatureForm } from "@/components/bourbon/CandidatureForm";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MobileBottomBar } from "@/components/bourbon/MobileBottomBar";
+import { LatestArticles } from "@/components/bourbon/LatestArticles";
+
+export const revalidate = 300;
 
 export default function Home() {
   return (
@@ -49,6 +52,7 @@ export default function Home() {
           <CandidatureForm />
         </div>
       </SectionWrapper>
+      <LatestArticles />
       <footer className="bg-black mt-6 px-6 py-10">
         <div className="max-w-5xl mx-auto flex flex-col items-center gap-6">
           <nav
@@ -66,6 +70,19 @@ export default function Home() {
                     className="text-white/60 hover:text-white transition-colors"
                   >
                     Études dentaires en Espagne
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p className="text-white font-semibold mb-2">Blog</p>
+              <ul className="list-none m-0 p-0">
+                <li className="my-1">
+                  <a
+                    href="/blog"
+                    className="text-white/60 hover:text-white transition-colors"
+                  >
+                    Tous les articles
                   </a>
                 </li>
               </ul>

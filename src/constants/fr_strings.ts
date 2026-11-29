@@ -18,6 +18,7 @@ export const COPY = {
         label: "Études dentaires en Espagne",
         href: "/etudes-dentaires-en-espagne",
       },
+      { label: "Blog", href: "/blog" },
     ] as const,
     cta: "Commencer votre dossier",
     ctaMobile: "Candidature",

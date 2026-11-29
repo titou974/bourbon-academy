@@ -24,3 +24,32 @@ model Candidature {
   bulletinUrls String[]
   status       String   @default("pending")
 }
+
+model Article {
+  id               String   @id @default(cuid())
+  gotTheRefId      String   @unique
+  slug             String   @unique
+  title            String
+  content          String
+  metaDescription  String?
+  language         String   @default("fr-FR")
+  category         String?
+  subcategory      String?
+  authorName       String?
+  authorBio        String?
+  authorPhotoUrl   String?
+  faq              Json     @default("[]")
+  ctaUrl           String?
+  featuredImageUrl String?
+  featuredImageAlt String?
+  publishedAt      DateTime
+  updatedAt        DateTime
+  revision         BigInt   @default(0)
+}
+
+model WebhookDelivery {
+  key       String   @id
+  status    Int
+  response  Json
+  createdAt DateTime @default(now())
+}
