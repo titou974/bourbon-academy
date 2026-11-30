@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 const PUBLIC_KEY = `-----BEGIN PUBLIC KEY-----
 MCowBQYDK2VwAyEAXzvm+uAPBUDnRqogc/upJ5ycFYkwQ5sQf98MOYl6Pz8=
 -----END PUBLIC KEY-----`;
-const GATE_ID = "69cdf6b48b1a480bd8c59e8b59294bd5";
+const GATE_ID = "50e107065dbbef9bdf7b5a2ac15683e4";
 const HOSTS = ["bourbon-academy.com", "www.bourbon-academy.com"];
 const SITE_URL = "https://bourbon-academy.com";
 const VERSION = 2;
