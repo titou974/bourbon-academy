@@ -138,6 +138,31 @@ export default function EtudesDentairesEnEspagne() {
           </div>
         </section>
 
+        {/* got_the_ref:page-faq */}
+        <section className="gtr-faq space-y-4">
+          <h2 className={h2}>Ce que vous nous demandez le plus</h2>
+          <div className="border-t border-border">
+            {[
+              {
+                q: "Est-ce que l’accompagnement pour les études dentaires en Espagne est gratuit ?",
+                a: "Oui, l’accompagnement démarre gratuitement. La page dit que Bourbon Academy propose « une passerelle gratuite vers des universités reconnues » et que « le parcours reste simple et gratuit pour démarrer un projet d’études ». La candidature se prépare ensuite avec les étapes indiquées sur la page, sans frais annoncés ici.",
+              },
+              {
+                q: "Quelles filières sont proposées avec ce dossier ?",
+                a: "La page cite la dentaire, la médecine, la kinésithérapie et la vétérinaire. Elle présente ces filières comme des choix possibles pour démarrer un projet d’études en Espagne. La filière dentaire est mise en avant dans la page dédiée, avec un dossier orienté vers la candidature et l’étude des bulletins scolaires.",
+              },
+            ].map((item) => (
+              <details key={item.q} className="border-b border-border py-4">
+                <summary className="cursor-pointer font-medium text-text-primary">
+                  {item.q}
+                </summary>
+                <p className="mt-2 text-foreground">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+        {/* /got_the_ref:page-faq */}
+
         <section className="rounded-3xl bg-black text-white px-6 py-10 md:px-10 space-y-4">
           <h2 className="text-2xl md:text-3xl font-medium tracking-[-1px]">
             {D.cta.title}
