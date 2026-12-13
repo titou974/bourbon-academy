@@ -22,7 +22,7 @@ Le suivi se fait en ligne. L’ouverture et la gestion de votre dossier coûtent
 
 ## Quel accompagnement Bourbon Academy assure-t-elle pour des études en Espagne jusqu’à la candidature ?
 
-Bourbon Academy vous accompagne depuis le choix de la filière jusqu’à la candidature en Espagne. L’équipe aide à structurer les informations du dossier, mais elle ne choisit pas votre orientation à votre place. Vous gardez la main sur chaque décision liée à vos études.
+Bourbon Academy vous accompagne depuis le choix de la filière jusqu’à la candidature en Espagne. L’équipe aide à structurer les informations du dossier, mais elle ne choisit pas votre orientation à votre place. Vous gardez la main sur chaque décision liée à vos études. Pour découvrir l’ensemble de l’accompagnement proposé, consultez notre page dédiée aux [études supérieures en Espagne](https://bourbon-academy.com/).
 
 Le parcours commence par votre projet. Vous indiquez les études qui vous attirent et les éléments utiles à votre candidature. Notre équipe vous aide ensuite à mettre le dossier en ordre pour éviter de déposer des informations dispersées.
 

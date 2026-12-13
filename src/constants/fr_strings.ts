@@ -30,8 +30,9 @@ export const COPY = {
   hero: {
     titlePartOne: "Bourbon",
     titlePartTwo: "Academy",
-    titleSuffix: ", études supérieures en Espagne",
-    subtitle: "Accédez aux meilleures écoles d'Espagne",
+    titleSuffix: ", études supérieures en Espagne en ligne",
+    subtitle:
+      "Bourbon Academy accompagne les études supérieures en Espagne en ligne. L'équipe, composée d'étudiants, guide la candidature du choix de la filière aux bulletins scolaires. Le réseau compte plus de 10 000 étudiants accompagnés et plus de 100 filières accessibles.",
     ctaPrimary: "Commencer mon projet d'étude",
     ctaSecondary: "En savoir plus",
     franceLabel: "DROM et France",
@@ -328,7 +329,7 @@ export const COPY = {
     title: "Bourbon Academy | Études supérieures en Espagne",
     titleTemplate: "%s | Bourbon Academy",
     description:
-      "Bourbon Academy accompagne les étudiants en études supérieures en Espagne, du choix de la filière à la candidature. L'équipe guide aussi les bulletins scolaires.",
+      "Bourbon Academy accompagne les études supérieures en Espagne et guide la candidature, du choix de la filière aux bulletins scolaires.",
     keywords: [
       "études en Espagne",
       "étudier en Espagne",
@@ -351,10 +352,10 @@ export const COPY = {
 
   dentaire: {
     path: "/etudes-dentaires-en-espagne",
-    title: "Études dentaires en Espagne | Bourbon Academy",
+    title: "Études dentaires Espagne | Bourbon Academy",
     description:
       "Études dentaires en Espagne, Bourbon Academy accompagne le dossier avec une passerelle gratuite vers des universités reconnues et un échange direct avec des étudiants.",
-    offerTitle: "Études dentaires en Espagne accompagnées",
+    offerTitle: "Études dentaires en Espagne : accompagnement personnalisé",
     breadcrumbHome: "Accueil",
     breadcrumbLabel: "études dentaires en espagne",
     h1: "Études dentaires en Espagne",

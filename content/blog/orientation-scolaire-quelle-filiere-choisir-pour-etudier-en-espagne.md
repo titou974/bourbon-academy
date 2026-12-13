@@ -1,5 +1,5 @@
 ---
-title: "Orientation scolaire : quelle filière choisir pour étudier en Espagne ?"
+title: "Orientation scolaire pour étudier en Espagne | Bourbon Academy"
 description: "L’orientation scolaire vers l’Espagne commence par le choix d’une filière et vos bulletins scolaires. Le dossier est étudié avant la candidature."
 date: "2026-11-29T22:12:03.458Z"
 updated: "2026-11-29T22:12:00.690Z"
@@ -30,7 +30,7 @@ Les étudiants qui candidatent depuis la France ou les DROM-COM ont le même bes
 
 ## Quelles filières Bourbon Academy met-elle en avant ?
 
-Bourbon Academy met en avant la filière dentaire et la kinésithérapie pour les projets de santé. La médecine figure aussi parmi les parcours cités, comme la filière vétérinaire. Chaque demande exige pourtant une étude distincte du dossier avant la candidature.
+Bourbon Academy met en avant la filière dentaire et la kinésithérapie pour les projets de santé. La médecine figure aussi parmi les parcours cités, comme la filière vétérinaire. Chaque demande exige pourtant une étude distincte du dossier avant la candidature, dans le cadre des [études supérieures en Espagne](https://bourbon-academy.com/) accompagnées par l'équipe.
 
 La filière dentaire attire des candidats qui ont déjà un projet précis. Les [études dentaires en Espagne](https://bourbon-academy.com/etudes-dentaires-en-espagne) correspondent à un parcours que l’équipe accompagne jusqu’à la candidature. Les bulletins scolaires restent utiles pour préparer ce dossier.
 

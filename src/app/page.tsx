@@ -10,6 +10,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MobileBottomBar } from "@/components/bourbon/MobileBottomBar";
 import { LatestArticles } from "@/components/bourbon/LatestArticles";
+import { HomeFaq } from "@/components/bourbon/HomeFaq";
 
 export const revalidate = 300;
 
@@ -53,6 +54,7 @@ export default function Home() {
         </div>
       </SectionWrapper>
       <LatestArticles />
+      <HomeFaq />
       <footer className="bg-black mt-6 px-6 py-10">
         <div className="max-w-5xl mx-auto flex flex-col items-center gap-6">
           <nav

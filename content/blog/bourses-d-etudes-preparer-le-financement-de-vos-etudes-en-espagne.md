@@ -24,7 +24,7 @@ Votre projet reste à votre main. Prenez le temps de vérifier les critères de 
 
 Les bourses d’études peuvent couvrir des besoins différents selon l’organisme qui les attribue et les règles qu’il fixe. Certaines aides regardent le parcours scolaire, d’autres tiennent compte de la situation du candidat. Il faut donc lire les conditions de chaque demande avant de la préparer.
 
-Ne partez pas du principe qu’une aide paiera l’ensemble de vos études en Espagne. Une bourse peut intervenir sur une partie des frais, mais son montant et son usage relèvent de l’organisme concerné. Votre budget doit rester construit sans supposer qu’une demande sera acceptée.
+Ne partez pas du principe qu’une aide paiera l’ensemble de vos études en Espagne. Une bourse peut intervenir sur une partie des frais, mais son montant et son usage relèvent de l’organisme concerné. Votre budget doit rester construit sans supposer qu’une demande sera acceptée, et les [études supérieures en Espagne](https://bourbon-academy.com/) présentées par Bourbon Academy vous donnent le cadre du projet à financer.
 
 Concrètement, commencez par relier chaque aide à votre filière et à votre calendrier de candidature. Une demande liée à un projet précis est plus simple à expliquer. Gardez les informations exactes sur l’établissement visé et sur votre parcours.
 
