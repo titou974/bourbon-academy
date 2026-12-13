@@ -352,7 +352,7 @@ export const COPY = {
 
   dentaire: {
     path: "/etudes-dentaires-en-espagne",
-    title: "Études dentaires Espagne | Bourbon Academy",
+    title: "Faire des études dentaires Espagne | Bourbon Academy",
     description:
       "Études dentaires en Espagne, Bourbon Academy accompagne le dossier avec une passerelle gratuite vers des universités reconnues et un échange direct avec des étudiants.",
     offerTitle: "Études dentaires en Espagne : accompagnement personnalisé",
