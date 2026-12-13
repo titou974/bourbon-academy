@@ -25,5 +25,6 @@
   },
   "url": "/blog/{slug}",
   "index": "/blog",
-  "webhook": { "path": "/api/got-the-ref/publier" }
+  "webhook": { "path": "/api/got-the-ref/publier" },
+  "template": null
 }
