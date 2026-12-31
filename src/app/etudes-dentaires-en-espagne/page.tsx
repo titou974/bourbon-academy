@@ -44,6 +44,36 @@ const jsonLd = {
   ],
 };
 
+const BLOG_LINKS = [
+  {
+    anchor: "l'orientation scolaire en Espagne",
+    href: `${SITE_URL}/blog/orientation-scolaire-quelle-filiere-choisir-pour-etudier-en-espagne`,
+  },
+  {
+    anchor: "la candidature aux études en Espagne",
+    href: `${SITE_URL}/blog/etudes-en-espagne-preparer-votre-candidature-en-ligne`,
+  },
+  {
+    anchor: "les bourses d'études en Espagne",
+    href: `${SITE_URL}/blog/bourses-d-etudes-preparer-le-financement-de-vos-etudes-en-espagne`,
+  },
+];
+
+function withLinks(text: string) {
+  const found = BLOG_LINKS.find((l) => text.includes(l.anchor));
+  if (!found) return text;
+  const [before, ...rest] = text.split(found.anchor);
+  return (
+    <>
+      {before}
+      <Link href={found.href} className="underline underline-offset-4 font-medium">
+        {found.anchor}
+      </Link>
+      {rest.join(found.anchor)}
+    </>
+  );
+}
+
 const h2 =
   "text-2xl md:text-3xl font-medium tracking-[-1px] text-text-primary";
 
@@ -94,7 +124,7 @@ export default function EtudesDentairesEnEspagne() {
         <section className="space-y-4">
           <h2 className={h2}>{D.steps.title}</h2>
           <p className="text-base md:text-lg leading-relaxed text-foreground">
-            {D.steps.text}
+            {withLinks(D.steps.text)}
           </p>
         </section>
 
@@ -110,7 +140,7 @@ export default function EtudesDentairesEnEspagne() {
                   {item.title}
                 </h3>
                 <p className="text-sm md:text-base text-foreground">
-                  {item.text}
+                  {withLinks(item.text)}
                 </p>
               </div>
             ))}
@@ -132,7 +162,7 @@ export default function EtudesDentairesEnEspagne() {
                 <summary className="cursor-pointer font-medium text-text-primary">
                   {item.q}
                 </summary>
-                <p className="mt-2 text-foreground">{item.a}</p>
+                <p className="mt-2 text-foreground">{withLinks(item.a)}</p>
               </details>
             ))}
           </div>
