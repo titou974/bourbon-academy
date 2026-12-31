@@ -32,7 +32,7 @@ export const COPY = {
     titlePartTwo: "Academy",
     titleSuffix: ", études supérieures en Espagne en ligne",
     subtitle:
-      "Bourbon Academy accompagne les études supérieures en Espagne en ligne. L'équipe, composée d'étudiants, guide la candidature du choix de la filière aux bulletins scolaires. Le réseau compte plus de 10 000 étudiants accompagnés et plus de 100 filières accessibles.",
+      "Bourbon Academy accompagne les étudiants qui souhaitent étudier en Espagne en ligne. Son équipe, composée d’étudiants, guide la candidature du choix de la filière aux bulletins scolaires. Le réseau compte plus de 10 000 étudiants accompagnés et plus de 100 filières accessibles.",
     ctaPrimary: "Commencer mon projet d'étude",
     ctaSecondary: "En savoir plus",
     franceLabel: "DROM et France",
@@ -326,10 +326,10 @@ export const COPY = {
   },
 
   metadata: {
-    title: "Bourbon Academy | Études supérieures en Espagne",
+    title: "Bourbon Academy | Étudier en Espagne",
     titleTemplate: "%s | Bourbon Academy",
     description:
-      "Bourbon Academy accompagne les études supérieures en Espagne et guide la candidature, du choix de la filière aux bulletins scolaires.",
+      "Bourbon Academy accompagne ceux qui veulent étudier en Espagne et guide leur candidature, du choix de la filière aux bulletins scolaires, avec plus de 100 filières accessibles.",
     keywords: [
       "études en Espagne",
       "étudier en Espagne",
@@ -369,7 +369,7 @@ export const COPY = {
     },
     steps: {
       title: "Un accompagnement par étapes",
-      text: "Bourbon Academy structure le dossier en trois étapes : choisir la filière, renseigner ses coordonnées, puis transmettre ses bulletins scolaires. Le parcours reste simple et gratuit pour démarrer un projet d'études, avec des filières comme dentaire, médecine, kinésithérapie et vétérinaire. Le suivi se fait avec des jeunes qui ont déjà vécu ces études en Espagne.",
+      text: "Bourbon Academy structure le dossier en trois étapes : choisir la filière, renseigner ses coordonnées, puis transmettre ses bulletins scolaires. Le parcours reste simple et gratuit pour démarrer un projet d'études, avec des filières comme dentaire, médecine, kinésithérapie et vétérinaire. Le suivi se fait avec des jeunes qui ont déjà vécu ces études en Espagne. Si vous hésitez encore sur la filière, notre article sur l'orientation scolaire en Espagne peut vous aider à clarifier votre projet.",
     },
     cards: {
       title: "Ce que l'équipe apporte",
@@ -384,7 +384,7 @@ export const COPY = {
         },
         {
           title: "Dossier validé",
-          text: "Les bulletins scolaires servent à l'étude du dossier avant la candidature en Espagne.",
+          text: "Les bulletins scolaires servent à l'étude du dossier avant la candidature en Espagne. Pour bien préparer cette étape, consultez notre guide sur la candidature aux études en Espagne.",
         },
       ],
     },
@@ -397,7 +397,7 @@ export const COPY = {
       items: [
         {
           q: "Comment commencer le dossier ?",
-          a: "Le parcours démarre en choisissant la filière, puis en renseignant les coordonnées. Les bulletins scolaires sont transmis ensuite pour l'étude du dossier.",
+          a: "Le parcours démarre en choisissant la filière, puis en renseignant les coordonnées. Les bulletins scolaires sont transmis ensuite pour l'étude du dossier. Pensez aussi à vous renseigner sur les bourses d'études en Espagne pour financer votre projet.",
         },
         {
           q: "Qui accompagne la candidature ?",
